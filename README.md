@@ -1,4 +1,4 @@
-# Glass Menu - Jo5-k — 0.1.10
+# Glass Menu - Jo5-k — 0.1.12
 
 ## Português
 
