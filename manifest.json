@@ -1,7 +1,7 @@
 {
   "id": "glass_menu_jo5k",
   "name": "Glass Menu - Jo5-k",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "api": 3,
   "entry": "main.lua",
   "profile": "overhaul",
@@ -21,6 +21,6 @@
   "affects_link": false,
   "author": "Jo5-k",
   "description": "Native field menu presentation; excludes battle menus.",
-  "experimental": true,
+  "experimental": false,
   "github": "Jo5-K/glass-menu-jo5-k"
 }
